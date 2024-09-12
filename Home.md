@@ -1,1 +1,1 @@
-Welcome to the user-modelling-project-neural-navigators wiki!
+Idea: Adaptive fact learning system that incorporates speech analysis to track uncertainty of facts
