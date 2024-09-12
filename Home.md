@@ -22,6 +22,7 @@ Prosodic features include elements like pitch (fundamental frequency), speech ra
 MFCC is used as first step in any automatic speech recognition. Short term power spectrum of any sound represented by the Mel frequency cepstral (MFC) and combination of MFCC makes the MFC. It can be derived from a type of inverse Fourier transform(cepstral) representation. MFC allows a better representation of sound because in MFC the frequency bands are equally distributed on the Mel scale which approximates the human auditory system’s response more closely.
 
 Could use a simple Convolutional Neural Network (CNN) to learn complex patterns in acoustic features to distinguish confident vs. non-confident speech.
+We could also use one of available tools based on Praat to extract prosodic features.
 
 ## Incorporating a user model
 ...
