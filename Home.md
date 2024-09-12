@@ -14,11 +14,10 @@ Prosodic features include elements like pitch (fundamental frequency), speech ra
 
 **Algorithms:**
 
-Hidden Markov Models (HMMs): Used to model the temporal variations in prosodic features.
-Gaussian Mixture Models (GMMs): Often used to classify prosodic features into confidence levels.
-Support Vector Machines (SVMs): Applied to prosodic features for classification of confident vs. non-confident speech.
-
-Mel-frequency cepstral coefficients (MFCCs) and spectral properties can be used to train machine learning models for detecting confidence.
+* Hidden Markov Models (HMMs): Used to model the temporal variations in prosodic features.
+* Gaussian Mixture Models (GMMs): Often used to classify prosodic features into confidence levels.
+* Support Vector Machines (SVMs): Applied to prosodic features for classification of confident vs. non-confident speech.
+* Mel-frequency cepstral coefficients (MFCCs) and spectral properties can be used to train machine learning models for detecting confidence.
 
 MFCC is used as first step in any automatic speech recognition. Short term power spectrum of any sound represented by the Mel frequency cepstral (MFC) and combination of MFCC makes the MFC. It can be derived from a type of inverse Fourier transform(cepstral) representation. MFC allows a better representation of sound because in MFC the frequency bands are equally distributed on the Mel scale which approximates the human auditory system’s response more closely.
 
