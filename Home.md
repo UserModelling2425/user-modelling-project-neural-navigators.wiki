@@ -1,5 +1,5 @@
 # Main idea
-Adaptive fact learning system that incorporates speech analysis to track uncertainty of facts
+Adaptive fact learning system that incorporates speech analysis to track confidence/uncertainty of facts. By using already existing speech recognition/transcription software (e.g. the software MemoryLab uses at the time of writing this), the system evaluates whether the answer is correct or not. This is nothing new of course, therefore, our system additionally investigates the power spectrum of the soundwave to recognize doubt in the answer (binomial/continuous; we are not sure yet), which can, for example, manifest in the form of higher pitch. We then want to implement this as an additional parameter in the decay of activation [d(t)=c∗e^(A(t−1))+α], or implement this in the rate of forgetting _α_. By doing so, we hope to optimize the timing of repeated presentation of an item even better. 
 
 # Algorithm
 ... Linas
