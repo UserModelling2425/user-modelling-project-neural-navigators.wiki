@@ -8,4 +8,4 @@ Adaptive fact learning system that incorporates speech analysis to track confide
 
 # User interface
 ...
-![](Images/UI_Design_Protoype.png)
+![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/9bf56102ffde9556518ec39a2fa67b7f295162b0/Images/UI_Design_Protoype.png)
