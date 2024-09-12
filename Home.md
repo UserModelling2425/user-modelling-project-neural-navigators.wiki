@@ -8,3 +8,4 @@ Adaptive fact learning system that incorporates speech analysis to track confide
 
 # User interface
 ...
+![](Images/UI_Design_Protoype.png)
