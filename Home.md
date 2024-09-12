@@ -25,7 +25,7 @@ Could use a simple Convolutional Neural Network (CNN) to learn complex patterns 
 We could also use one of available tools based on Praat to extract prosodic features.
 
 ## Incorporating a user model
-...
+Given that a person's regular speech patterns are likely to be unique for any given person, the system needs to be able to track the baseline for the prosodic features of a person's speech. This creates a user model within the system that can be used to determine when a person's speech patterns diverge from their baseline. A possible way to do this is by estimating and continuously updating a distribution for each prosodic feature of a given person's speech patterns during learning. Then, by setting a threshold for each distribution, e.g. when a given value is $i\sigma$ apart from the mean in a normal distribution, diverging values of specific prosodic features can be detected when they cross the threshold. Depending on how far a value diverges from the mean, a confidence level can be determined for each prosodic feature.
 
 # User interface
 ...
