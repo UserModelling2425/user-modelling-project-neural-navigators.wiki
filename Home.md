@@ -8,4 +8,5 @@ Adaptive fact learning system that incorporates speech analysis to track confide
 
 # User interface
 ...
+#TODO: Will be making this image smaller and adding another image to show what happens if you respond correctly/incorrectly. Under that, I'll add some text explaining the design.
 ![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/9bf56102ffde9556518ec39a2fa67b7f295162b0/Images/UI_Design_Protoype.png)
