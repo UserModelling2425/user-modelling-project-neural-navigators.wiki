@@ -2,17 +2,17 @@
 Adaptive fact learning system that incorporates speech analysis to track confidence/uncertainty of facts. By using already existing speech recognition/transcription software (e.g. [RealtimeSTT](https://github.com/KoljaB/RealtimeSTT?tab=readme-ov-file)), the system evaluates whether the answer is correct or not. This is nothing new of course, therefore, our system additionally investigates the power spectrum of the soundwave using MFC (or a similar application of FFT) to recognize doubt in the answer (binomial/continuous; we are not sure yet), which can, for example, manifest in the form of higher pitch. We then want to implement this as an additional parameter in the decay of activation [d(t)=c∗e^(A(t−1))+α], or implement this in the rate of forgetting _α_. By doing so, we hope to optimize the timing of repeated presentation of an item even better. 
 
 # Algorithm
-Prosodic Analysis
+**Prosodic Analysis**
 
 Prosodic features include elements like pitch (fundamental frequency), speech rate, intonation, loudness, and pause patterns. Changes in these features can indicate a speaker's emotional state, including confidence.
 
-Key Features:
+**Key Features:**
 
-Pitch: Confident speakers tend to have more controlled and stable pitch. Nervous or uncertain speakers may exhibit pitch variability.
-Speech Rate: Confident speakers often maintain a steady speech rate, while hesitant or uncertain individuals may have slower or more erratic speech patterns.
-Loudness: Confident speakers are generally louder and more assertive, while less confident individuals may speak more quietly.
+* Pitch: Confident speakers tend to have more controlled and stable pitch. Nervous or uncertain speakers may exhibit pitch variability.
+* Speech Rate: Confident speakers often maintain a steady speech rate, while hesitant or uncertain individuals may have slower or more erratic speech patterns.
+* Loudness: Confident speakers are generally louder and more assertive, while less confident individuals may speak more quietly.
 
-Algorithms:
+**Algorithms:**
 
 Hidden Markov Models (HMMs): Used to model the temporal variations in prosodic features.
 Gaussian Mixture Models (GMMs): Often used to classify prosodic features into confidence levels.
