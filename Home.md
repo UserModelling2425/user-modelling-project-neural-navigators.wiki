@@ -53,18 +53,25 @@ For the User Interface design, we decided to keep the layout minimalistic to red
 Currently, the UI for the starting menu has not been designed yet, but will be done later. This is because the focus has been put on the task first. However, some ideas for the starting screen include:
 
 * The colour palette should match the design of the task, but doesn't have to be as muted as the task (distractions are not as important to consider on the starting menu screen).
-* Some type of mascot (like duolingo's bird) to be recognized?
+* Something to indicate that the responses will be picked up by the microphone?
 * Include a world map?
 * Add options for which continent you want to focus on.
+* Between the starting menu and the task, there should be an instructions screen.
 
 ### Task UI:
 
+The main focus of the task UI is to present the stimuli with little distraction. This is done by only including the stimuli in addition to a response box that actively records the microphone input and shows what is being picked up in text. (e.g. in the picture below, the user has said "Indonesia" out loud.)
+
 ![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/9bf56102ffde9556518ec39a2fa67b7f295162b0/Images/UI_Design_Protoype.png)
 
-Currently, we have a "REC" symbol on the bottom left corner of the UI to show to the user that the microphone is recording. We intend to use this to make the user aware of the microphone being switch "on" or "off", so that we eliminate the uncertainty of being recorded by the user.
+Currently, we have a "REC" symbol on the bottom left corner of the UI to show to the user that the microphone is recording. We intend to use this to make the user aware of the microphone being switched "on" or "off", so that we eliminate the uncertainty of being recorded by the user.
+
+#### Feedback to the User:
+
+The task provides feedback to the user to signal if their response was correct/incorrect.
 
 ![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/01263340480a16230e26912408dcc7bd588c0fb3/Images/Protoype_Correct_even_smaller.gif) ![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/15a78f2226f6fa523fbb372d269037e8e02f3007/Images/Protoype_InCorrect_Static_even_smaller.png)
 
+**TODO:** If the user gets the answer wrong, the correct response should be shown in the response box (and maybe also played on headphones?). This will be changed in the upcoming UI design.
 
-**Todo**: design the starting page for the application. Currently, the design has not been discussed, as the focus has been put on the layout of the actual task. Additionally, the bigger image above should be reduced in width slightly, so that it nicely lines up with the other images :^)
 
