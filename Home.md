@@ -66,12 +66,18 @@ The main focus of the task UI is to present the stimuli with little distraction.
 
 Currently, we have a "REC" symbol on the bottom left corner of the UI to show to the user that the microphone is recording. We intend to use this to make the user aware of the microphone being switched "on" or "off", so that we eliminate the uncertainty of being recorded by the user.
 
+#### Stimuli:
+
+For this experiment, we have chosen outlines of countries to be the stimuli. The user will have to vocally respond with the name of the country to get the trial correct.
+
+**Todo:** As for countries with disputed border lines, we have not yet made a decision on how to show them. Maybe just used what Google Maps has as reference.
+
 #### Feedback to the User:
 
 The task provides feedback to the user to signal if their response was correct/incorrect.
 
 ![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/01263340480a16230e26912408dcc7bd588c0fb3/Images/Protoype_Correct_even_smaller.gif) ![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/15a78f2226f6fa523fbb372d269037e8e02f3007/Images/Protoype_InCorrect_Static_even_smaller.png)
 
-**TODO:** If the user gets the answer wrong, the correct response should be shown in the response box (and maybe also played on headphones?). This will be changed in the upcoming UI design.
+**TODO:** If the user gets the answer wrong, the correct response should be shown in the response box (and maybe also played on headphones?). This will be changed in the upcoming UI design update.
 
 
