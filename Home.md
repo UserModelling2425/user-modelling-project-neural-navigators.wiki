@@ -43,11 +43,23 @@ Things to be taken into account:
 
 # User interface
 
-![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/9bf56102ffde9556518ec39a2fa67b7f295162b0/Images/UI_Design_Protoype.png)
+### General UI Decisions:
+For the User Interface design, we decided to keep the layout minimalistic to reduce the amount of visual distractions on the page. Additionally, the colours used will be in a muted tone to help with this effect. However, if the app tries to communicate something important to the user (e.g. Correct/Incorrect response), this information will be provided in a more pronounced colour to try and point attention toward that message. 
 
-For the User Interface design, we decided to keep the layout minimalistic to reduce the amount of distractions on the page.
+**Todo:** For the "rec" symbol on the bottom left, the saliency of the red will be discussed in an upcoming meeting.
+
+### Starting Screen UI:
+
+Currently, the UI for the starting menu has not been designed yet, but will be done later. This is because the focus has been put on the task first.
+
+### Task UI:
+
+![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/9bf56102ffde9556518ec39a2fa67b7f295162b0/Images/UI_Design_Protoype.png)
 
 Currently, we have a "REC" symbol on the bottom left corner of the UI to show to the user that the microphone is recording. We intend to use this to make the user aware of the microphone being switch "on" or "off", so that we eliminate the uncertainty of being recorded by the user.
 
 ![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/01263340480a16230e26912408dcc7bd588c0fb3/Images/Protoype_Correct_even_smaller.gif) ![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/15a78f2226f6fa523fbb372d269037e8e02f3007/Images/Protoype_InCorrect_Static_even_smaller.png)
+
+
+**Todo**: design the starting page for the application. Currently, the design has not been discussed, as the focus has been put on the layout of the actual task. Additionally, the bigger image above should be reduced in width slightly, so that it nicely lines up with the other images :^)
 
