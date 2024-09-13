@@ -46,4 +46,4 @@ Things to be taken into account:
 #TODO: Will be making this image smaller and adding another image to show what happens if you respond correctly/incorrectly. Under that, I'll add some text explaining the design. Create a starting/menu screen.
 ![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/9bf56102ffde9556518ec39a2fa67b7f295162b0/Images/UI_Design_Protoype.png)
 
-![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/79b8984762faec3452a9e9ef93a2d67dbc82228d/Images/UI_Correct_Gif.gif)
+![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/01263340480a16230e26912408dcc7bd588c0fb3/Images/Protoype_Correct_even_smaller.gif)
