@@ -47,6 +47,5 @@ Things to be taken into account:
 
 For the User Interface design, we decided to keep the layout minimalistic to reduce the amount of distractions on the page. Currently, we have a "REC" symbol on the bottom left corner of the UI to show to the user that the microphone is recording. We intend to use this to make the user aware of the microphone being switch "on" or "off", so that we eliminate the uncertainty of being recorded by the user.
 
-![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/01263340480a16230e26912408dcc7bd588c0fb3/Images/Protoype_Correct_even_smaller.gif)
+![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/01263340480a16230e26912408dcc7bd588c0fb3/Images/Protoype_Correct_even_smaller.gif) ![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/15a78f2226f6fa523fbb372d269037e8e02f3007/Images/Protoype_InCorrect_Static_even_smaller.png)
 
-![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/15a78f2226f6fa523fbb372d269037e8e02f3007/Images/Protoype_InCorrect_Static_even_smaller.png)
