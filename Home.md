@@ -25,11 +25,21 @@ Could use a simple Convolutional Neural Network (CNN) to learn complex patterns 
 We could also use one of available tools based on Praat to extract prosodic features.
 
 ## Incorporating a user model
-The adaptive fact learning system itself is based on SlimStampen/MemoryLab ([original paper](https://research.rug.nl/en/publications/predicting-university-students-exam-performance-using-a-model-bas)), which incorporates a user model through the form of a computational cognitive model based on the ACT-R framework ([book](https://academic.oup.com/book/4367)). Each fact that is learned when using the learning system is represented by a *chunk* that has a level of *activation*. The change in the level of activation is determined over time by the *decay* of activation, which is expressed through the formula:
+The adaptive fact learning system itself is based on SlimStampen/MemoryLab ([original paper](https://research.rug.nl/en/publications/predicting-university-students-exam-performance-using-a-model-bas)), which incorporates a user model through the form of a computational cognitive model based on the ACT-R framework ([book](https://academic.oup.com/book/4367)). Each fact that is learned when using the learning system is represented by a *chunk* $i$ that has a level of *activation* $A_i(t)$:
 
-$$d(t)=c∗e^{A(t−1)}+α$$
+$$A_i(t) = \ln\left( \sum^n_{j=1} t_j^{-d_i(t)} \right)$$
+
+The level of activation $A_i$ at time $t$ is determined by both the sum of $n$ previous encounters ($t_1, ..., t_n$ seconds ago) and the *decay* of activation $d(t)$, which is expressed through the formula:
+
+$$d_i(t)=c∗e^{A(t−1)}+α$$
+
+The model adapts the estimated decay of a chunk for a given user by estimating the value for the rate of forgetting $\alpha$ for a chunk. Then, by using a scheduling algorithm that determines which chunks are the mostly likely to be forgotten the soonest, facts (or chunks) will be presented in such a way that facts will be remembered optimally over time.
 
 Given that a person's regular speech patterns are likely to be unique for any given person, the system needs to be able to track the baseline for the prosodic features of a person's speech. This creates a user model within the system that can be used to determine when a person's speech patterns diverge from their baseline. A possible way to do this is by estimating and continuously updating a distribution for each prosodic feature of a given person's speech patterns during learning. Then, by setting a threshold for each distribution, e.g. when a given value is $i\sigma$ apart from the mean in a normal distribution, diverging values of specific prosodic features can be detected when they cross the threshold. Depending on how far a value diverges from the mean, a confidence level can be determined for each prosodic feature.
+
+Things to be taken into account:
+- How can the confidence levels of the speech patterns be incorporated into the adaptive fact learning system? Can the confidence levels influence the change in the rate of forgetting $\alpha$? Or is an additional parameter needed for the decay formula (or elsewhere in the system)?
+- How do the confidence levels of the speech patterns influence the user model, when a wrong answer is given during learning? E.g. if the confidence level is high while the answer is wrong, should this be represented in the cognitive model as more likely to be forgotten than when the confidence level is low?
 
 # User interface
 ...
