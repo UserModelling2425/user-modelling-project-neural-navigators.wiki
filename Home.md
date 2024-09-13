@@ -46,11 +46,16 @@ Things to be taken into account:
 ### General UI Decisions:
 For the User Interface design, we decided to keep the layout minimalistic to reduce the amount of visual distractions on the page. Additionally, the colours used will be in a muted tone to help with this effect. However, if the app tries to communicate something important to the user (e.g. Correct/Incorrect response), this information will be provided in a more pronounced colour to try and point attention toward that message. 
 
-**Todo:** For the "rec" symbol on the bottom left, the saliency of the red will be discussed in an upcoming meeting.
+**Todo:** For the "REC" symbol located in the bottom left of the screen, the saliency of the red will be discussed in an upcoming meeting as this could be distracting during the task.
 
 ### Starting Screen UI:
 
-Currently, the UI for the starting menu has not been designed yet, but will be done later. This is because the focus has been put on the task first.
+Currently, the UI for the starting menu has not been designed yet, but will be done later. This is because the focus has been put on the task first. However, some ideas for the starting screen include:
+
+* The colour palette should match the design of the task, but doesn't have to be as muted as the task (distractions are not as important to consider on the starting menu screen).
+* Some type of mascot (like duolingo's bird) to be recognized?
+* Include a world map?
+* Add options for which continent you want to focus on.
 
 ### Task UI:
 
