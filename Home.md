@@ -25,6 +25,10 @@ Could use a simple Convolutional Neural Network (CNN) to learn complex patterns 
 We could also use one of available tools based on Praat to extract prosodic features.
 
 ## Incorporating a user model
+The adaptive fact learning system itself is based on SlimStampen/MemoryLab ([original paper](https://research.rug.nl/en/publications/predicting-university-students-exam-performance-using-a-model-bas)), which incorporates a user model through the form of a computational cognitive model based on the ACT-R framework ([book](https://academic.oup.com/book/4367)). Each fact that is learned when using the learning system is represented by a *chunk* that has a level of *activation*. The change in the level of activation is determined over time by the *decay* of activation, which is expressed through the formula:
+
+$$d(t)=c∗e^{A(t−1)}+α$$
+
 Given that a person's regular speech patterns are likely to be unique for any given person, the system needs to be able to track the baseline for the prosodic features of a person's speech. This creates a user model within the system that can be used to determine when a person's speech patterns diverge from their baseline. A possible way to do this is by estimating and continuously updating a distribution for each prosodic feature of a given person's speech patterns during learning. Then, by setting a threshold for each distribution, e.g. when a given value is $i\sigma$ apart from the mean in a normal distribution, diverging values of specific prosodic features can be detected when they cross the threshold. Depending on how far a value diverges from the mean, a confidence level can be determined for each prosodic feature.
 
 # User interface
