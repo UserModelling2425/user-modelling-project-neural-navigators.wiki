@@ -14,8 +14,6 @@ Prosodic features include elements like pitch (fundamental frequency), speech ra
 
 **Algorithms:**
 
-* Hidden Markov Models (HMMs): Used to model the temporal variations in prosodic features.
-* Gaussian Mixture Models (GMMs): Often used to classify prosodic features into confidence levels.
 * Support Vector Machines (SVMs): Applied to prosodic features for classification of confident vs. non-confident speech.
 * Mel-frequency cepstral coefficients (MFCCs) and spectral properties can be used to train machine learning models for detecting confidence.
 
@@ -23,6 +21,8 @@ MFCC is used as first step in any automatic speech recognition. Short term power
 
 Could use a simple Convolutional Neural Network (CNN) to learn complex patterns in acoustic features to distinguish confident vs. non-confident speech.
 We could also use one of available tools based on Praat to extract prosodic features.
+
+To get starting data we plan to record users using the app and label the responses. We use Speech Recognition python library to transcribe speech and extract features. We use SVM to classify these features of speech into confident or doubtful. We plan to fine tune the classification based on some data from each users. For example the first 10-20 trials we would ask if the participant was confident in their answer.
 
 ## Incorporating a user model
 The adaptive fact learning system itself is based on SlimStampen/MemoryLab ([original paper](https://research.rug.nl/en/publications/predicting-university-students-exam-performance-using-a-model-bas)), which incorporates a user model through the form of a computational cognitive model based on the ACT-R framework ([book](https://academic.oup.com/book/4367)). Each fact that is learned when using the learning system is represented by a *chunk* $i$ that has a level of *activation* $A_i(t)$:
