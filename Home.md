@@ -85,3 +85,10 @@ The task provides feedback to the user to signal if their response was correct/i
 ![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/01263340480a16230e26912408dcc7bd588c0fb3/Images/Protoype_Correct_even_smaller.gif) ![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/15a78f2226f6fa523fbb372d269037e8e02f3007/Images/Protoype_InCorrect_Static_even_smaller.png)
 
 **TODO:** If the user gets the answer wrong, the correct response should be shown in the response box (and maybe also played on headphones?). This will be changed in the upcoming UI design update.
+Update UI animations.
+
+# Study design
+
+To determine whether it is useful to use doubt detection in education times we will look at time to mastery on a set of countries. We will compare our model to basic slimstampen model.
+
+
