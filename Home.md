@@ -41,6 +41,12 @@ Things to be taken into account:
 - How can the confidence levels of the speech patterns be incorporated into the adaptive fact learning system? Can the confidence levels influence the change in the rate of forgetting $\alpha$? Or is an additional parameter needed for the decay formula (or elsewhere in the system)?
 - How do the confidence levels of the speech patterns influence the user model, when a wrong answer is given during learning? E.g. if the confidence level is high while the answer is wrong, should this be represented in the cognitive model as more likely to be forgotten than when the confidence level is low?
 
+There are 4 outcomes
+Correct and confident. - Do nothing.
+Correct and doubtful. - Adjust activation.
+Incorrect and confident. - Probably adjust activation or let slimstampen act naturally.
+Incorrect and doubtful. - Do nothing.
+
 # User interface
 
 ### General UI Decisions:
