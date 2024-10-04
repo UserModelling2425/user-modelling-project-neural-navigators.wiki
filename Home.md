@@ -89,6 +89,6 @@ Update UI animations.
 
 # Study design
 
-To determine whether it is useful to use doubt detection in education times we will look at time to mastery on a set of countries. We will compare our model to basic slimstampen model.
+To determine whether it is useful to use doubt detection in education, we will look at time to mastery on a set of countries. We will compare our model with doubt detection user model implemented to basic slimstampen model. 
 
 
