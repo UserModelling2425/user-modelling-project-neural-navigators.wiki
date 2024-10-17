@@ -76,7 +76,6 @@ The main focus of the task UI is to present the stimuli with little distraction.
 
 ![presentationofcountry](https://github.com/user-attachments/assets/7c5d4051-5df1-45ef-a631-87974c4f1626)
 
-![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/9bf56102ffde9556518ec39a2fa67b7f295162b0/Images/UI_Design_Protoype.png)
 
 Currently, we have a "REC" symbol on the bottom left corner of the UI to show to the user that the microphone is recording. We intend to use this to make the user aware of the microphone being switched "on" or "off", so that we eliminate the uncertainty of being recorded by the user.
 
@@ -90,7 +89,8 @@ For this experiment, we have chosen outlines of countries to be the stimuli. The
 
 The task provides feedback to the user to signal if their response was correct/incorrect.
 
-![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/01263340480a16230e26912408dcc7bd588c0fb3/Images/Protoype_Correct_even_smaller.gif) ![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/15a78f2226f6fa523fbb372d269037e8e02f3007/Images/Protoype_InCorrect_Static_even_smaller.png)
+![correct](https://github.com/user-attachments/assets/09137f1d-757d-43fe-9810-4c43e83f18e7)
+![answer took too long](https://github.com/user-attachments/assets/302c6547-2ebd-4887-8294-845b766c0e0f)
 
 **TODO:** If the user gets the answer wrong, the correct response should be shown in the response box (and maybe also played on headphones?). This will be changed in the upcoming UI design update.
 Update UI animations.
