@@ -19,10 +19,15 @@ Prosodic features include elements like pitch (fundamental frequency), speech ra
 
 MFCC is used as first step in any automatic speech recognition. Short term power spectrum of any sound represented by the Mel frequency cepstral (MFC) and combination of MFCC makes the MFC. It can be derived from a type of inverse Fourier transform(cepstral) representation. MFC allows a better representation of sound because in MFC the frequency bands are equally distributed on the Mel scale which approximates the human auditory system’s response more closely.
 
-Could use a simple Convolutional Neural Network (CNN) to learn complex patterns in acoustic features to distinguish confident vs. non-confident speech.
-We could also use one of available tools based on Praat to extract prosodic features.
 
-To get starting data we plan to record users using the app and label the responses. We use Speech Recognition python library to transcribe speech and extract features. We use SVM to classify these features of speech into confident or doubtful. We plan to fine tune the classification based on some data from each users. For example the first 10-20 trials we would ask if the participant was confident in their answer.
+To get starting data we recorded users using the app and label the responses. We use Speech Recognition python library to transcribe speech and extract features. We tried to use SVM to classify these features of speech into confident or doubtful. However, SVM performance was poor and because of that we decided to use Convolutional Neural Network (CNN) instead. We implemented a Convolutional Neural Network (CNN) to predict whether an audio sample is confident or doubtful based on the audio features. CNNs are often used for tasks like audio classification, where they can learn to recognize patterns in spectrograms (visual representations of sound) or directly from raw audio data. Here's how it works:
+1. Feature Extraction: We extract Mel spectrograms from the audio files as input to the CNN. Mel spectrograms are a visual representation of the frequency spectrum of audio over time, and they work well for audio classification tasks with CNNs.
+2. CNN Model: The CNN architecture is designed to process the spectrograms and make predictions. The CNN consists of multiple convolutional layers  followed by pooling layers to progressively reduce the dimensionality of the input.
+3. Training: The CNN will be trained on the extracted features from your confident and doubtful audio files.
+4. Fine tuning: We will fine tune our model on the subject after the first block of trials where the participant has to indicate confidence of their answers. Fine-tuning it on a particular subject dataset by continuing training on new data with a reduced learning rate and fewer epochs allows us to avoid overfitting and avoid overwriting previously learned features.
+5. Prediction: Once trained, the model will predict the confidence level of new audio files (either confident or doubtful). 
+
+This CNN-based approach provided us with better accuracy than the SVM, we believe the reason is that CNNs are adept at learning from spectrograms, which capture both time and frequency characteristics of the audio data.
 
 ## Incorporating a user model
 The adaptive fact learning system itself is based on SlimStampen/MemoryLab ([original paper](https://research.rug.nl/en/publications/predicting-university-students-exam-performance-using-a-model-bas)), which incorporates a user model through the form of a computational cognitive model based on the ACT-R framework ([book](https://academic.oup.com/book/4367)). Each fact that is learned when using the learning system is represented by a *chunk* $i$ that has a level of *activation* $A_i(t)$:
@@ -43,8 +48,8 @@ Things to be taken into account:
 
 There are 4 outcomes
 Correct and confident. - Do nothing.
-Correct and doubtful. - Adjust activation.
-Incorrect and confident. - Probably adjust activation or let slimstampen act naturally.
+Correct and doubtful. - Adjust rate of forgetting for the item.
+Incorrect and confident. - Probably adjust rate of forgetting or let slimstampen act naturally.
 Incorrect and doubtful. - Do nothing.
 
 # User interface
