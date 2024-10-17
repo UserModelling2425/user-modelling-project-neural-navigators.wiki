@@ -74,6 +74,8 @@ Currently, the UI for the starting menu has not been designed yet, but will be d
 
 The main focus of the task UI is to present the stimuli with little distraction. This is done by only including the stimuli in addition to a response box that actively records the microphone input and shows what is being picked up in text. (e.g. in the picture below, the user has said "Indonesia" out loud.)
 
+![presentationofcountry](https://github.com/user-attachments/assets/7c5d4051-5df1-45ef-a631-87974c4f1626)
+
 ![](https://github.com/UserModelling2425/user-modelling-project-neural-navigators/blob/9bf56102ffde9556518ec39a2fa67b7f295162b0/Images/UI_Design_Protoype.png)
 
 Currently, we have a "REC" symbol on the bottom left corner of the UI to show to the user that the microphone is recording. We intend to use this to make the user aware of the microphone being switched "on" or "off", so that we eliminate the uncertainty of being recorded by the user.
