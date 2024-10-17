@@ -95,6 +95,8 @@ The task provides feedback to the user to signal if their response was correct/i
 **TODO:** If the user gets the answer wrong, the correct response should be shown in the response box (and maybe also played on headphones?). This will be changed in the upcoming UI design update.
 Update UI animations.
 
+![udoubtful](https://github.com/user-attachments/assets/8508fbc6-b41b-44a6-b885-b22537efb943)
+
 # Study design
 
 To determine whether it is useful to use doubt detection in education, we will look at time to mastery on a set of countries. We will compare our model with doubt detection user model implemented to basic slimstampen model. We will probably try to do this as a within-subject study.
