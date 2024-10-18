@@ -97,7 +97,36 @@ Update UI animations.
 
 ![udoubtful](https://github.com/user-attachments/assets/8508fbc6-b41b-44a6-b885-b22537efb943)
 
-# Study design
+# Experiment design
+
+Before the trials of the experiment start, the participant will be given 5 question they have to type in (for the purpose of gathering information about the participant demographics):
+- "What is your age?"
+- "What gender do you identify as?"
+- "What nationality are you?"
+- "How familiar are you with geography?"
+
+After the answers to these questions have been typed in, the participant will be presented with a screen that gives an explanation about the upcoming trial.
+
+## Blocks
+Using a within-subject design, the experiment will consist of 3 blocks of trials:
+- **Block 1**: _Familiarization and fine-tuning the doubt detection model_  
+This block is designed to help participants get accustomed to the experimental setup and the task at hand.
+    1. (_If stimulus has NOT been presented before_)  
+The name of the shown country is given at the start.  
+Text-to-speech is used to show how to pronounce the name of the shown country.  
+Whenever the 'Space' key is pressed --> go to the next trial.
+    2. (_If stimulus has been presented before_)  
+The name of the shown country is hidden.  
+Whenever the 'Space' key is pressed --> use the microphone to give the name of the shown country.  
+When the participant is finished speaking the name into the microphone --> both the correct answer and the participant's answer are shown, with the correctness of the participant's answer (red: incorrect answer, green: correct answer)
+Notes:
+        - The participant has to start speaking WITHIN 3 seconds (this is to prevent cheating by staying silent until the participant remembers the answer from a previous encounter of the current stimulus)  
+--> otherwise, an error and the correct answer will be given, while the participant's answer will be assumed as incorrect 
+        - When the participant start speaking, they have 4 seconds to finish their phrase (this is to prevent cheating by speaking slowly until the participant remembers the answer from a previous encounter of the current stimulus)  
+--> otherwise, an error and the correct answer will be given, while the participant's answer will be assumed as incorrect  
+    When the participant is finished speaking
+- **Block 2**
+- **Block 3**
 
 To determine whether it is useful to use doubt detection in education, we will look at time to mastery on a set of countries. We will compare our model with doubt detection user model implemented to basic slimstampen model. We will probably try to do this as a within-subject study.
 
