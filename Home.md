@@ -110,23 +110,28 @@ After the answers to these questions have been typed in, the participant will be
 ## Blocks
 Using a within-subject design, the experiment will consist of 3 blocks of trials:
 - **Block 1**: _Familiarization and fine-tuning the doubt detection model_  
-This block is designed to help participants get accustomed to the experimental setup and the task at hand.
-    1. (_If stimulus has NOT been presented before_)  
-The name of the shown country is given at the start.  
-Text-to-speech is used to show how to pronounce the name of the shown country.  
-Whenever the 'Space' key is pressed --> go to the next trial.
-    2. (_If stimulus has been presented before_)  
-The name of the shown country is hidden.  
-Whenever the 'Space' key is pressed --> use the microphone to give the name of the shown country.  
-When the participant is finished speaking the name into the microphone --> both the correct answer and the participant's answer are shown, with the correctness of the participant's answer (red: incorrect answer, green: correct answer)
-Notes:
-        - The participant has to start speaking WITHIN 3 seconds (this is to prevent cheating by staying silent until the participant remembers the answer from a previous encounter of the current stimulus)  
+This block is designed to help participants get accustomed to the experimental setup and the task at hand. After a previously presented stimulus is shown, the participant will be prompted to decide whether they felt 'confident' or 'doubtful' about their answer. After this block has ended, the audio recordings of this block's trials and their respective prompted confidence answer will be used to fine-tune the doubt detection model to the participant's voice. The reaction time and rate of forgetting for each trial that is measured within this block will be assumed to be purely preparatory and not included in the final results.  
+Two types of trials can occur:
+    1. (_A stimulus has NOT been presented before_)  
+        - The name of the shown country is given at the start.  
+        - Text-to-speech is used to show how to pronounce the name of the shown country.
+        - Whenever the 'Space' key is pressed --> the trial ends
+    2. (_A stimulus has been presented before_)  
+        - The name of the shown country is hidden.  
+        - The start time of the trial is measured.  
+        - Whenever the 'Space' key is pressed  
+--> the reaction time of the trial is calculated (time of pressing 'Space' - start time trial) and the participant should use the microphone to give the name of the shown country.  
+        - When the participant is finished speaking the name into the microphone  
+--> both the correct answer and the participant's answer are shown, with the correctness of the participant's answer (red: incorrect answer, green: correct answer)
+        - When the participant is finished speaking  
+--> a prompt will be shown in which the participant has to state whether they were feeling 'confident' (by pressing 'A') or 'doubtful' (by pressing 'L') about their answer, after which the trial ends
+        - Notes:
+            - The participant has to start speaking WITHIN 3 seconds (this is to prevent cheating by staying silent until the participant remembers the answer from a previous encounter of the current stimulus)  
 --> otherwise, an error and the correct answer will be given, while the participant's answer will be assumed as incorrect 
-        - When the participant start speaking, they have 4 seconds to finish their phrase (this is to prevent cheating by speaking slowly until the participant remembers the answer from a previous encounter of the current stimulus)  
+            - When the participant start speaking, they have 4 seconds to finish their phrase (this is to prevent cheating by speaking slowly until the participant remembers the answer from a previous encounter of the current stimulus)  
 --> otherwise, an error and the correct answer will be given, while the participant's answer will be assumed as incorrect  
-    When the participant is finished speaking
-- **Block 2**
-- **Block 3**
+- **Block 2**: _Adaptive fact learning (WITH doubt detection)_
+- **Block 3**: _Adaptive fact learning (WITHOUT doubt detection)_
 
 To determine whether it is useful to use doubt detection in education, we will look at time to mastery on a set of countries. We will compare our model with doubt detection user model implemented to basic slimstampen model. We will probably try to do this as a within-subject study.
 
