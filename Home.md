@@ -1,5 +1,5 @@
 # Main idea
-Adaptive fact learning system that incorporates speech analysis to track confidence/uncertainty of facts. By using already existing speech recognition/transcription software, the system evaluates whether the answer is correct or not. This is nothing new of course, therefore, our system additionally investigates the Mel spectograms using a CNN to recognize doubt in the answer. We then want to implement this as an additional parameter in the decay of activation "$$d_i(t)=c∗e^{A(t−1)}+α$$", that interacts with _α_. By doing so, we hope to optimize the timing of repeated presentation of an item even better. 
+Adaptive fact learning system that incorporates speech analysis to track confidence/uncertainty of facts. By using already existing speech recognition/transcription software, the system evaluates whether the answer is correct or not. This is nothing new of course, therefore, our system additionally investigates the Mel spectograms using a CNN to recognize doubt in the answer. We then want to implement this as an additional parameter in the decay of activation " $$d_i(t)=c∗e^{A(t−1)}+α$$ ", that interacts with _α_. By doing so, we hope to optimize the timing of repeated presentation of an item even better. 
 
 # Algorithm
 **Prosodic Analysis**
