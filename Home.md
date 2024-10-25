@@ -105,12 +105,13 @@ Before the trials of the experiment start, the participant will be given 5 quest
 - "What nationality are you?"
 - "How familiar are you with geography?"
 
-After the answers to these questions have been typed in, the participant will be presented with a screen that gives an explanation about the upcoming trial. During the experiment, the mastery of facts will be measured by determining whether the activation of a fact is still above the forget threshold after 10 minutes (the length of a block). 
+After the answers to these questions have been typed in, the participant will be presented with a screen that gives an explanation about the upcoming trial. During the experiment, the mastery of facts will be measured by determining whether the activation of a fact is still above the forget threshold after 10 minutes (the length of a block). The time it takes for a participant to reach mastery will be used as the metric to compare the systems/check the manipulation.
 
 ## Blocks
-Using a within-subject design, the experiment will consist of 3 blocks of trials. 3 different sets of stimuli have been prepared, with each consisting of 20 different stimuli and no two sets sharing identical stimuli. The first block will always have the same stimuli set for each participant (_training set_). The stimuli sets for the second and third block are sampled from a set consisting of two different stimuli set (_set 1_ and _set 2_), giving 4 different combination orders: (_set 1_, _set 1_), (_set 1_, _set 2_), (_set 2_, _set 1_) and (_set 2_, _set 2_).
+Using a within-subject design, the experiment will consist of 3 blocks of trials. The first block is a training and fine-tuning block, whereas the second and third blocks use the standard and doubt-detection system, of which the order is chosen randomly. Three different sets of stimuli have been prepared, with the first block having twenty stimuli and the second and third both consisting of fifteen different stimuli, and no two sets sharing identical stimuli. The first block will always have the same stimuli set for each participant (_training set_). The order of the stimuli set for the second and third blocks is chosen randomly. 
+
 - **Block 1**: _Familiarization and fine-tuning the doubt detection model_  
-In this block, participants get accustomed to the experimental setup and the task at hand. Stimuli will keep being presented until 10 minutes after the start of the block. After a previously presented stimulus is shown, the participant will be prompted to decide whether they felt 'confident' or 'doubtful' about their answer. After this block has ended, the audio recordings of this block's trials and their respective prompted confidence answer will be used to fine-tune the doubt detection model to the participant's voice. The reaction time and rate of forgetting for each trial that is measured within this block will be assumed to be purely preparatory and not included in the final results.  
+In this block, participants get accustomed to the experimental setup and the task at hand. Stimuli will keep being presented until 15 minutes after the start of the block. After a previously presented stimulus is shown, the participant will be prompted to decide whether they felt 'confident' or 'doubtful' about their answer. After this block has ended, the audio recordings of this block's trials and their respective prompted confidence answer will be used to fine-tune the doubt detection model to the participant's voice. The reaction time and rate of forgetting for each trial that is measured within this block will be assumed to be purely preparatory and not included in the final results.  
 Two types of trials can occur:
     1. (_A stimulus has NOT been presented before_)  
         - The name of the shown country is given at the start.  
@@ -130,10 +131,10 @@ Two types of trials can occur:
 --> otherwise, an error and the correct answer will be given, while the participant's answer will be assumed as incorrect 
             - When the participant start speaking, they have 4 seconds to finish their phrase (this is to prevent cheating by speaking slowly until the participant remembers the answer from a previous encounter of the current stimulus)  
 --> otherwise, an error and the correct answer will be given, while the participant's answer will be assumed as incorrect  
-- **Block 2**: _Adaptive fact learning (WITH doubt detection)_  
+- **Block 2/3**: _Adaptive fact learning (WITH doubt detection)_  
 In this block, participants do the same types of trials as in the first block, but with 3 major differences:
     1. Reaction times and rates of forgetting from facts in this block will be measured and used in the final results.
     2. No prompt will be shown that asks the participant for whether they felt 'confident' and 'doubtful' about their answers
     3. The fine-tuned doubt detection model will determine whether the participant felt 'confident' or 'doubtful' about their answer using the respective audio recording. Based on the output of the model ('confident' or 'doubtful') and the correctness of the participant's answer ('correct' or 'wrong'), the rate of forgetting ($\alpha$) for the current presented stimulus will be adjusted by multiplying with the relevant doubt modifier.
-- **Block 3**: _Adaptive fact learning (WITHOUT doubt detection)_  
-This block will be the same as block 2, but without adjusting the rate of forgetting for stimuli through the fine-tuned doubt detection model.
+- **Block 2/3**: _Adaptive fact learning (WITHOUT doubt detection)_  
+This block will be the same as block the doubt-detection block, but without adjusting the rate of forgetting for stimuli through the fine-tuned doubt detection model.
