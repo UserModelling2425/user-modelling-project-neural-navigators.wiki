@@ -84,6 +84,7 @@ If the user gets the answer wrong, the correct response is shown in the response
 #### Indicate Doubt prompt
 
 During the first block, after each trial of non-new stimuli, the user is prompted to indicate whether they were doubtful/confident: 
+
 ![udoubtful](https://github.com/user-attachments/assets/8508fbc6-b41b-44a6-b885-b22537efb943)
 
 
