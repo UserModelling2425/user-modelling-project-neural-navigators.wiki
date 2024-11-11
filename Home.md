@@ -47,11 +47,13 @@ Things to be taken into account:
 - How can the confidence levels of the speech patterns be incorporated into the adaptive fact learning system? Can the confidence levels influence the change in the rate of forgetting $\alpha$? Or is an additional parameter needed for the decay formula (or elsewhere in the system)?
 - How do the confidence levels of the speech patterns influence the user model, when a wrong answer is given during learning? E.g. if the confidence level is high while the answer is wrong, should this be represented in the cognitive model as more likely to be forgotten than when the confidence level is low?
 
-There are 4 outcomes
-Correct and confident. - Do nothing.
-Correct and doubtful. - Adjust rate of forgetting for the item.
-Incorrect and confident. - Probably adjust rate of forgetting or let slimstampen act naturally.
-Incorrect and doubtful. - Do nothing.
+For the final model, we decided to add a doubt-detection parameter (δ) in the form of a multiplier for the RoF (_α_):
+
+$$d_i(t)=c∗e^{A(t−1)}+α∗δ(l)$$
+
+The values the doubt detection parameter can take, given the answer and doubt-classification, are shown below:
+
+![image](https://github.com/user-attachments/assets/ca270451-5456-47d3-94f6-10c0a3bba27a)
 
 # User interface
 
