@@ -130,6 +130,8 @@ In this block, participants do the same types of trials as in the first block, b
 This block will be the same as block the doubt-detection block, but without adjusting the rate of forgetting for stimuli through the fine-tuned doubt detection model.
 
 
+### Trial Overview
+
 The figure below depicts the trial overview. 
 
 ![image](https://github.com/user-attachments/assets/637372a2-63ad-4a1b-9c59-b25db6201754)
