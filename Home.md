@@ -60,18 +60,6 @@ The values the doubt detection parameter can take, given the answer and doubt-cl
 ### General UI Decisions:
 For the User Interface design, we decided to keep the layout minimalistic to reduce the amount of visual distractions on the page. Additionally, the colours used will be in a muted tone to help with this effect. However, if the app tries to communicate something important to the user (e.g. Correct/Incorrect response), this information will be provided in a more pronounced colour to try and point attention towards that message. 
 
-**TODO:** For the "REC" symbol located in the bottom left of the screen, the saliency of the red will be discussed in an upcoming meeting, as this could be distracting during the task.
-
-### Starting Screen UI:
-
-Currently, the UI for the starting menu has not been designed yet, but will be done later. This is because the focus has been put on the task first. However, some ideas for the starting screen include:
-
-* The colour palette should match the design of the task, but doesn't have to be as muted as the task (distractions are not as important to consider on the starting menu screen).
-* Something to indicate that the responses will be picked up by the microphone?
-* Include a world map?
-* Add options for which continent you want to focus on.
-* Between the starting menu and the task, there should be an instructions screen.
-
 ### Task UI:
 
 The main focus of the task UI is to present the stimuli with little distraction. This is done by only including the stimuli in addition to a response box that actively records the microphone input and shows what is being picked up in text. (e.g. in the picture below, the user has said "Indonesia" out loud.)
@@ -79,13 +67,9 @@ The main focus of the task UI is to present the stimuli with little distraction.
 ![presentationofcountry](https://github.com/user-attachments/assets/7c5d4051-5df1-45ef-a631-87974c4f1626)
 
 
-Currently, we have a "REC" symbol on the bottom left corner of the UI to show to the user that the microphone is recording. We intend to use this to make the user aware of the microphone being switched "on" or "off", so that we eliminate the uncertainty of being recorded by the user.
-
 #### Stimuli:
 
 For this experiment, we have chosen outlines of countries to be the stimuli. The user will have to vocally respond with the name of the country to get the trial correct.
-
-**TODO:** As for countries with disputed border lines, we have not yet made a decision on how to show them. Maybe just use what Google Maps has as reference?
 
 #### Feedback to the User:
 
@@ -94,10 +78,14 @@ The task provides feedback to the user to signal if their response was correct/i
 ![correct](https://github.com/user-attachments/assets/09137f1d-757d-43fe-9810-4c43e83f18e7)
 ![answer took too long](https://github.com/user-attachments/assets/302c6547-2ebd-4887-8294-845b766c0e0f)
 
-**TODO:** If the user gets the answer wrong, the correct response should be shown in the response box (and maybe also played on headphones?). This will be changed in the upcoming UI design update.
-Update UI animations.
 
+If the user gets the answer wrong, the correct response is shown in the response box and played into the headphones once again.
+
+#### Indicate Doubt prompt
+
+During the first block, after each trial of non-new stimuli, the user is prompted to indicate whether they were doubtful/confident: 
 ![udoubtful](https://github.com/user-attachments/assets/8508fbc6-b41b-44a6-b885-b22537efb943)
+
 
 # Experiment design
 
@@ -140,3 +128,9 @@ In this block, participants do the same types of trials as in the first block, b
     3. The fine-tuned doubt detection model will determine whether the participant felt 'confident' or 'doubtful' about their answer using the respective audio recording. Based on the output of the model ('confident' or 'doubtful') and the correctness of the participant's answer ('correct' or 'wrong'), the rate of forgetting ($\alpha$) for the current presented stimulus will be adjusted by multiplying with the relevant doubt modifier.
 - **Block 2/3**: _Adaptive fact learning (WITHOUT doubt detection)_  
 This block will be the same as block the doubt-detection block, but without adjusting the rate of forgetting for stimuli through the fine-tuned doubt detection model.
+
+
+The figure below depicts the trial overview. 
+
+![image](https://github.com/user-attachments/assets/637372a2-63ad-4a1b-9c59-b25db6201754)
+
